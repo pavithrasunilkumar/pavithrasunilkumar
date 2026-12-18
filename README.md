@@ -250,7 +250,15 @@ Real-time pothole detection system with geospatial analytics and live road-healt
 
 <td width="50%" valign="top">
 
+<sub>
+<b>🏠 SahaAI</b>
+<a href="https://github.com/SahaAI-Team/SahaAI">
+<img src="https://img.shields.io/badge/-181717?style=flat-square&logo=github&logoColor=white">
+</a>
+</sub><br>
 
+<sub>Agentic AI · Hybrid RAG · React · Node.js</sub><br>
+AI-powered household workforce platform with a tool-calling booking agent, hybrid RAG assistant, and fake-review detection, in English, Hindi and Marathi.
 
 </td>
 </tr>
