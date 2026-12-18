@@ -30,7 +30,7 @@ I don't start with "what technology can I use?"  I start with "what's broken?"
 
 - InHire hit Gemini rate limits → added a TF-IDF fallback to keep recommendations running
 - IntriVue's single-prompt setup hallucinated → replaced it with a 6-agent pipeline + eval layer, cutting hallucinations 35%
-- SahaAI's open reviews were easy to fake and hard to trust → built fake-review detection whose trust score feeds back into who gets recommended next
+- SahaAI's AI assistant needed answers users could trust, not guesses → built hybrid RAG (BM25 + embeddings fused with Reciprocal Rank Fusion) so help answers are grounded in its own docs instead of invented
 
 `what matters`
 <br>
