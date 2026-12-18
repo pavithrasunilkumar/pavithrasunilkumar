@@ -168,6 +168,39 @@ I care about who needs it, what decision it changes, and whether AI is even the 
 <td width="50%" valign="top">
 
 <sub>
+<b>💼 InHire</b>
+<a href="https://github.com/pavithrasunilkumar/InHire">
+<img src="https://img.shields.io/badge/-181717?style=flat-square&logo=github&logoColor=white">
+</a>
+<a href="https://in-hire.vercel.app/login">
+<img src="https://img.shields.io/badge/-000000?style=flat-square&logo=vercel&logoColor=white">
+</a>
+</sub><br>
+
+<sub>ML · LangChain · React · Node.js</sub><br>
+AI job discovery platform with behavioral recommendation models and NLP-based resume-job matching pipelines.
+
+</td>
+
+<td width="50%" valign="top">
+
+<sub>
+<b>🏠 SahaAI</b>
+<a href="https://github.com/SahaAI-Team/SahaAI">
+<img src="https://img.shields.io/badge/-181717?style=flat-square&logo=github&logoColor=white">
+</a>
+</sub><br>
+
+<sub>Agentic AI · Hybrid RAG · React · Node.js</sub><br>
+AI-powered household workforce platform with a tool-calling booking agent, hybrid RAG assistant, and fake-review detection, in English, Hindi and Marathi.
+
+</td>
+</tr>
+
+<tr>
+<td width="50%" valign="top">
+
+<sub>
 <b>🎙️ IntriVue</b>
 <a href="https://github.com/pavithrasunilkumar/IntriVue">
 <img src="https://img.shields.io/badge/-181717?style=flat-square&logo=github&logoColor=white">
@@ -185,17 +218,17 @@ AI-powered interview platform leveraging LLMs and NLP for personalized mock inte
 <td width="50%" valign="top">
 
 <sub>
-<b>💼 InHire</b>
-<a href="https://github.com/pavithrasunilkumar/InHire">
+<b>🛣️ PathAegis</b>
+<a href="https://github.com/pavithrasunilkumar/PathAegis">
 <img src="https://img.shields.io/badge/-181717?style=flat-square&logo=github&logoColor=white">
 </a>
-<a href="https://in-hire.vercel.app/login">
+<a href="https://path-aegis.vercel.app/">
 <img src="https://img.shields.io/badge/-000000?style=flat-square&logo=vercel&logoColor=white">
 </a>
 </sub><br>
 
-<sub>ML · LangChain · React · Node.js</sub><br>
-AI job discovery platform with behavioral recommendation models and NLP-based resume-job matching pipelines.
+<sub>YOLOv8 · OpenCV · Geo Analytics</sub><br>
+Real-time pothole detection system with geospatial analytics and live road-health monitoring dashboards.
 
 </td>
 </tr>
@@ -226,39 +259,6 @@ Autonomous AI CFO platform for financial reasoning, forecasting, and intelligent
 
 <sub>Computer Vision · Satellite AI</sub><br>
 Satellite imagery intelligence system for vessel detection, AIS cross-referencing, and coastal threat analysis.
-
-</td>
-</tr>
-
-<tr>
-<td width="50%" valign="top">
-
-<sub>
-<b>🛣️ PathAegis</b>
-<a href="https://github.com/pavithrasunilkumar/PathAegis">
-<img src="https://img.shields.io/badge/-181717?style=flat-square&logo=github&logoColor=white">
-</a>
-<a href="https://path-aegis.vercel.app/">
-<img src="https://img.shields.io/badge/-000000?style=flat-square&logo=vercel&logoColor=white">
-</a>
-</sub><br>
-
-<sub>YOLOv8 · OpenCV · Geo Analytics</sub><br>
-Real-time pothole detection system with geospatial analytics and live road-health monitoring dashboards.
-
-</td>
-
-<td width="50%" valign="top">
-
-<sub>
-<b>🏠 SahaAI</b>
-<a href="https://github.com/SahaAI-Team/SahaAI">
-<img src="https://img.shields.io/badge/-181717?style=flat-square&logo=github&logoColor=white">
-</a>
-</sub><br>
-
-<sub>Agentic AI · Hybrid RAG · React · Node.js</sub><br>
-AI-powered household workforce platform with a tool-calling booking agent, hybrid RAG assistant, and fake-review detection, in English, Hindi and Marathi.
 
 </td>
 </tr>
